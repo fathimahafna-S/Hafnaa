@@ -1,0 +1,87 @@
+/* src/components/Experience/Experience.css */
+
+.experience {
+    background: var(--beige);
+  }
+  
+  .experience-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+  }
+  
+  .experience-card {
+    padding: 40px;
+    background: white;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  .experience-card:hover {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .exp-icon {
+    width: 70px;
+    height: 70px;
+    margin: 0 auto 20px;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.8rem;
+    color: white;
+  }
+  
+  .exp-duration {
+    display: inline-block;
+    padding: 5px 15px;
+    background: var(--gradient-secondary);
+    border-radius: 20px;
+    font-size: 0.85rem;
+    color: var(--coffee-brown);
+    margin-bottom: 15px;
+  }
+  
+  .exp-role {
+    font-size: 1.4rem;
+    color: var(--dark-brown);
+    margin-bottom: 10px;
+  }
+  
+  .exp-company {
+    font-size: 1.1rem;
+    color: var(--coffee-brown);
+    font-weight: 500;
+    margin-bottom: 25px;
+  }
+  
+  .exp-points {
+    list-style: none;
+    text-align: left;
+  }
+  
+  .exp-points li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 12px;
+    color: var(--coffee-brown);
+    font-size: 0.95rem;
+    line-height: 1.6;
+  }
+  
+  .exp-points li::before {
+    content: '✓';
+    position: absolute;
+    left: 0;
+    color: var(--coffee-brown);
+    font-weight: bold;
+  }
+  
+  @media (max-width: 768px) {
+    .experience-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  

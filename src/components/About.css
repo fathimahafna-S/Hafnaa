@@ -1,0 +1,143 @@
+/* src/components/About/About.css */
+
+.about {
+    background: var(--cream);
+  }
+  
+  .about-content {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 60px;
+    align-items: center;
+  }
+  
+  .about-image-section {
+    position: relative;
+  }
+  
+  .about-image {
+    width: 100%;
+    aspect-ratio: 4/5;
+    overflow: hidden;
+    padding: 20px;
+  }
+  
+  .about-image-placeholder {
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-secondary);
+    border-radius: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: var(--coffee-brown);
+  }
+  
+  .about-highlights {
+    position: absolute;
+    right: -30px;
+    top: 50%;
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+  }
+  
+  .highlight-card {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 20px;
+    background: white;
+  }
+  
+  .highlight-icon {
+    font-size: 1.5rem;
+    color: var(--coffee-brown);
+  }
+  
+  .highlight-card h4 {
+    font-size: 0.9rem;
+    color: var(--dark-brown);
+    margin-bottom: 2px;
+  }
+  
+  .highlight-card p {
+    font-size: 0.75rem;
+    color: var(--coffee-brown);
+  }
+  
+  .about-text h3 {
+    font-size: 1.8rem;
+    color: var(--dark-brown);
+    margin-bottom: 25px;
+  }
+  
+  .about-text p {
+    color: var(--coffee-brown);
+    margin-bottom: 20px;
+    font-size: 1rem;
+    line-height: 1.8;
+  }
+  
+  .about-text strong {
+    color: var(--dark-brown);
+  }
+  
+  .about-stats {
+    display: flex;
+    gap: 40px;
+    margin-top: 35px;
+    padding-top: 30px;
+    border-top: 1px solid var(--light-brown);
+  }
+  
+  .stat-item {
+    text-align: center;
+  }
+  
+  .stat-number {
+    display: block;
+    font-size: 2.5rem;
+    font-weight: 700;
+    background: var(--gradient-primary);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+  }
+  
+  .stat-label {
+    font-size: 0.9rem;
+    color: var(--coffee-brown);
+  }
+  
+  @media (max-width: 968px) {
+    .about-content {
+      grid-template-columns: 1fr;
+      gap: 40px;
+    }
+  
+    .about-image-section {
+      max-width: 400px;
+      margin: 0 auto;
+    }
+  
+    .about-highlights {
+      position: static;
+      transform: none;
+      flex-direction: row;
+      flex-wrap: wrap;
+      justify-content: center;
+      margin-top: 20px;
+    }
+  
+    .about-text {
+      text-align: center;
+    }
+  
+    .about-stats {
+      justify-content: center;
+    }
+  }
+  

@@ -1,0 +1,96 @@
+/* src/components/Projects/Projects.css */
+
+.projects {
+    background: var(--cream);
+  }
+  
+  .projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+    gap: 30px;
+  }
+  
+  .project-card {
+    background: white;
+    overflow: hidden;
+    transition: all 0.3s ease;
+  }
+  
+  .project-card:hover {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .project-image {
+    height: 200px;
+    overflow: hidden;
+  }
+  
+  .project-placeholder {
+    width: 100%;
+    height: 100%;
+    background: var(--gradient-secondary);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--coffee-brown);
+    font-size: 1rem;
+  }
+  
+  .project-content {
+    padding: 25px;
+  }
+  
+  .project-content h3 {
+    font-size: 1.3rem;
+    color: var(--dark-brown);
+    margin-bottom: 12px;
+  }
+  
+  .project-content p {
+    font-size: 0.95rem;
+    color: var(--coffee-brown);
+    line-height: 1.6;
+    margin-bottom: 15px;
+  }
+  
+  .project-tech {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 20px;
+  }
+  
+  .tech-tag {
+    padding: 5px 12px;
+    background: var(--beige);
+    border-radius: 15px;
+    font-size: 0.8rem;
+    color: var(--coffee-brown);
+  }
+  
+  .project-links {
+    display: flex;
+    gap: 15px;
+  }
+  
+  .project-link {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    text-decoration: none;
+    color: var(--coffee-brown);
+    font-size: 0.9rem;
+    font-weight: 500;
+    transition: color 0.3s ease;
+  }
+  
+  .project-link:hover {
+    color: var(--dark-brown);
+  }
+  
+  @media (max-width: 768px) {
+    .projects-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  

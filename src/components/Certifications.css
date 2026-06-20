@@ -1,0 +1,90 @@
+/* src/components/Certifications/Certifications.css */
+
+.certifications {
+    background: var(--cream);
+  }
+  
+  .cert-section {
+    margin-bottom: 60px;
+  }
+  
+  .cert-section:last-child {
+    margin-bottom: 0;
+  }
+  
+  .cert-subtitle {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 1.5rem;
+    color: var(--dark-brown);
+    margin-bottom: 30px;
+  }
+  
+  .cert-subtitle svg {
+    color: var(--coffee-brown);
+  }
+  
+  .cert-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 25px;
+  }
+  
+  .cert-card {
+    padding: 30px;
+    background: white;
+    text-align: center;
+    transition: all 0.3s ease;
+  }
+  
+  .cert-card:hover {
+    box-shadow: var(--shadow-medium);
+  }
+  
+  .cert-icon {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 20px;
+    background: var(--gradient-primary);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.5rem;
+    color: white;
+  }
+  
+  .cert-card h4 {
+    font-size: 1.1rem;
+    color: var(--dark-brown);
+    margin-bottom: 10px;
+  }
+  
+  .cert-type {
+    display: inline-block;
+    padding: 5px 15px;
+    background: var(--gradient-secondary);
+    border-radius: 15px;
+    font-size: 0.8rem;
+    color: var(--coffee-brown);
+  }
+  
+  .workshop-conductor {
+    font-size: 0.9rem;
+    color: var(--coffee-brown);
+    margin-bottom: 8px;
+  }
+  
+  .workshop-partner {
+    font-size: 0.8rem;
+    color: var(--light-brown);
+    font-style: italic;
+  }
+  
+  @media (max-width: 768px) {
+    .cert-grid {
+      grid-template-columns: 1fr;
+    }
+  }
+  
